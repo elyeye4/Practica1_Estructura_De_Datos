@@ -28,7 +28,9 @@ public class Practica1 {
         Imprimir nuevaImpresion = new Imprimir();
         String resultadoRec = nuevaImpresion.imprimir_recursiva(lista_numeros, 0);
         
-        
+        InversorNumeros Inversor = new InversorNumeros(lista_numeros);
+        int[] resultadoListaInverso = Inversor.InvertirIterativamente();
+        int[] resultadoListaRecursivo = Inversor.InvertirRecursivamente(0,new int[lista_numeros.length]);
         
         JOptionPane.showInternalMessageDialog(null,"La lista ingresada es: \n" + 
                 java.util.Arrays.toString(lista_numeros) + 
@@ -40,7 +42,14 @@ public class Practica1 {
                 resultadoSumaIte+
                 "\n---------\n" +
                 "Los datos de la lista impresos utilizando Recursividad: \n" +
-                resultadoRec
+                resultadoRec + 
+                //Ingrese aqui la impresion utilizando iteracion
+                "\n---------\n" +
+                "El resultado de la lista inversa utilizando Iteracion es: \n" +
+                java.util.Arrays.toString(resultadoListaInverso) +
+                "\n---------\n" +
+                "El resultado de la lista inversa utilizando Recursividad es: \n" +
+                java.util.Arrays.toString(resultadoListaRecursivo)
                  );
                 
     }
